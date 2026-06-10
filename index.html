@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiếp Sức Mùa Thi 2026 - Tạo Thẻ Lời Chúc Gửi Sĩ Tử</title>
+  <meta name="description" content="Trang web tạo thẻ chúc mừng, gửi những lời chúc tốt đẹp nhất đến các sĩ tử trong kỳ thi Tiếp Sức Mùa Thi 2026. Tự động xuất ảnh chất lượng cao 6400x4266 px.">
+  <link rel="stylesheet" href="style.css?v=25">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="logo-container">
+      <img src="logo.png" alt="UEL & SVVN Logo" class="header-logo">
+    </div>
+    <nav>
+      <a href="index.html" class="active">Tạo Thẻ Lời Chúc</a>
+      <a href="wishes.html">Bức Tường Lời Chúc</a>
+    </nav>
+  </header>
+
+  <!-- Container -->
+  <div class="container">
+    
+    <!-- Hero Title -->
+    <section class="hero">
+      <h1>Gửi Lời Chúc - Tiếp Sức Sĩ Tử 2026</h1>
+      <p>Nhập thông tin cá nhân và lời chúc tiếp sức của bạn để tạo ra những tấm thiệp ý nghĩa gửi tới các sĩ tử tự tin vững bước vượt vũ môn!</p>
+    </section>
+
+    <!-- Workspace Layout -->
+    <main class="workspace">
+      
+      <!-- Left side form -->
+      <section class="glass-card">
+        <h2 class="card-title">
+          <span>Thông Tin Lời Chúc</span>
+        </h2>
+        
+        <form id="wish-form" onsubmit="event.preventDefault();">
+          <div class="form-group">
+            <label for="name-input">Họ và Tên</label>
+            <input type="text" id="name-input" placeholder="Ví dụ: Nguyễn Văn A" maxlength="40" required value="Nguyễn Văn A">
+          </div>
+
+          <div class="form-group">
+            <label for="role-input">Chức vụ</label>
+            <select id="role-input" required>
+              <option value="Trưởng Ban Tổ chức">Trưởng Ban Tổ chức</option>
+              <option value="Phó Ban Tổ chức">Phó Ban Tổ chức</option>
+              <option value="Thành viên Ban Tổ chức">Thành viên Ban Tổ chức</option>
+              <option value="Đội trưởng">Đội trưởng</option>
+              <option value="Đội phó">Đội phó</option>
+              <option value="Tình nguyện viên" selected>Tình nguyện viên</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="squad-input">Đội hình</label>
+            <select id="squad-input" required>
+              <option value="Chương trình Tiếp sức mùa thi UEL 2026" selected>Chương trình Tiếp sức mùa thi UEL 2026</option>
+              <option value="Đội hình hỗ trợ Điểm thi 01">Đội hình hỗ trợ Điểm thi 01</option>
+              <option value="Đội hình hỗ trợ Điểm thi 02">Đội hình hỗ trợ Điểm thi 02</option>
+              <option value="Đội hình hỗ trợ Điểm thi 03">Đội hình hỗ trợ Điểm thi 03</option>
+              <option value="Đội hình hỗ trợ Điểm thi 04">Đội hình hỗ trợ Điểm thi 04</option>
+              <option value="Đội hình hỗ trợ Điểm thi 05">Đội hình hỗ trợ Điểm thi 05</option>
+              <option value="Đội hình hỗ trợ Điểm thi 06">Đội hình hỗ trợ Điểm thi 06</option>
+              <option value="Đội hình hỗ trợ Điểm thi 07">Đội hình hỗ trợ Điểm thi 07</option>
+              <option value="Đội hình hỗ trợ Điểm thi 08">Đội hình hỗ trợ Điểm thi 08</option>
+              <option value="Đội hình hỗ trợ Điểm thi 09">Đội hình hỗ trợ Điểm thi 09</option>
+              <option value="Đội hình hỗ trợ Điểm thi 10">Đội hình hỗ trợ Điểm thi 10</option>
+              <option value="Đội hình Truyền thông">Đội hình Truyền thông</option>
+              <option value="Đội hình Phản ứng nhanh">Đội hình Phản ứng nhanh</option>
+              <option value="Đội hình Hậu cần">Đội hình Hậu cần</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Ảnh cá nhân (Hình tròn bên trái)</label>
+            <label for="image-input" class="custom-file-upload">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+              Chọn ảnh của bạn
+            </label>
+            <input type="file" id="image-input" accept="image/*" style="display: none;">
+            <div id="file-name" class="file-name-display">Chưa chọn ảnh nào</div>
+            
+            <!-- Photo adjustment sliders (hidden by default) -->
+            <div id="photo-adjustments" class="photo-adjustments-container" style="display: none; margin-top: 1rem;">
+              <div class="range-group" style="margin-bottom: 0.75rem;">
+                <div class="range-header">
+                  <span>Phóng to ảnh</span>
+                  <span id="photo-zoom-val">1.0x</span>
+                </div>
+                <input type="range" id="photo-zoom" min="1" max="2.5" step="0.05" value="1">
+              </div>
+              <div class="range-container" style="margin-top: 0; margin-bottom: 0;">
+                <div class="range-group">
+                  <div class="range-header">
+                    <span>Dịch ngang (X)</span>
+                    <span id="photo-x-val">0%</span>
+                  </div>
+                  <input type="range" id="photo-x" min="-50" max="50" step="1" value="0">
+                </div>
+                <div class="range-group">
+                  <div class="range-header">
+                    <span>Dịch dọc (Y)</span>
+                    <span id="photo-y-val">0%</span>
+                  </div>
+                  <input type="range" id="photo-y" min="-50" max="50" step="1" value="0">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="wish-input">Lời chúc gửi sĩ tử</label>
+            <textarea id="wish-input" placeholder="Nhập lời chúc đong đầy năng lượng và tình yêu thương của bạn dành cho các sĩ tử..." maxlength="300" required>Chúc các sĩ tử 2026 tự tin, bình tĩnh, làm bài thật tốt và đạt kết quả cao nhất! Chúng mình luôn ở bên cạnh tiếp sức cho các bạn!</textarea>
+          </div>
+
+          <!-- Adjustments sliders for live adjustment -->
+          <div class="range-container">
+            <div class="range-group">
+              <div class="range-header">
+                <span>Cỡ chữ lời chúc</span>
+                <span id="font-size-val">40px</span>
+              </div>
+              <input type="range" id="font-size-slider" min="12" max="40" value="40">
+            </div>
+
+            <div class="range-group">
+              <div class="range-header">
+                <span>Căn lề dọc (Y)</span>
+                <span id="vertical-align-val">+103px</span>
+              </div>
+              <input type="range" id="vertical-align-slider" min="-120" max="120" value="103">
+            </div>
+          </div>
+
+          <!-- Info size sliders (hidden, defaults locked) -->
+          <div class="range-container" style="display:none;">
+            <div class="range-group">
+              <div class="range-header">
+                <span>Cỡ chữ tên</span>
+                <span id="name-size-val">34px</span>
+              </div>
+              <input type="range" id="name-size-slider" min="12" max="36" value="34">
+            </div>
+
+            <div class="range-group">
+              <div class="range-header">
+                <span>Cỡ chữ chức vụ / đội hình</span>
+                <span id="role-size-val">25px</span>
+              </div>
+              <input type="range" id="role-size-slider" min="10" max="28" value="25">
+            </div>
+
+            <div class="range-group">
+              <div class="range-header">
+                <span>Dịch thông tin lên/xuống</span>
+                <span id="info-offset-val">+67px</span>
+              </div>
+              <input type="range" id="info-offset-slider" min="-80" max="80" value="67">
+            </div>
+
+            <div class="range-group">
+              <div class="range-header">
+                <span>Dịch thông tin trái/phải</span>
+                <span id="info-x-offset-val">+43px</span>
+              </div>
+              <input type="range" id="info-x-offset-slider" min="-200" max="200" value="43">
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <button type="button" id="download-btn" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Tải Ảnh Thẻ
+            </button>
+            <button type="button" id="submit-btn" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              Nộp Thẻ
+            </button>
+            <a href="wishes.html" class="btn btn-full">
+              Xem Bức Tường Lời Chúc
+            </a>
+          </div>
+        </form>
+      </section>
+
+      <!-- Right side preview -->
+      <section class="preview-sticky">
+        <div class="preview-container" id="card-preview-container">
+          <img src="template_web.webp" alt="Template Web Preview" class="preview-bg" id="preview-bg-img">
+          
+          <!-- Personal Photo Container overlay -->
+          <div class="preview-photo-container">
+            <img id="preview-photo" class="preview-photo" src="" alt="Uploaded Photo" style="display: none;">
+          </div>
+          
+          <!-- Absolute HTML overlay matching template geometry -->
+          <div class="preview-overlay" id="text-overlay">
+            <div class="overlay-wish" id="overlay-wish-text"></div>
+            <div class="overlay-info" id="overlay-info-box">
+              <div class="overlay-name" id="overlay-name-text"></div>
+              <div class="overlay-role-squad" id="overlay-role-squad-text"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <img src="watermark.png" alt="Tiếp Sức Mùa Thi 2026 Watermark" class="footer-watermark">
+    <p>© 2026 Chiến dịch Tiếp Sức Mùa Thi. Thiết kế bằng cả trái tim dành tặng sĩ tử.</p>
+  </footer>
+
+  <!-- Web logic script -->
+  <script src="app.js?v=13"></script>
+</body>
+</html>
